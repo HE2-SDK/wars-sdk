@@ -33,7 +33,7 @@ namespace hh::physics {
         bool unk111;
     public:
         DEFAULT_CREATE_FUNC(PhysicsWorld);
-		virtual void* GetRuntimeTypeInfo() override;
+		virtual void* GetRuntimeTypeInfo() const override;
 		virtual void OnAddedToGame() override;
 		virtual void OnRemovedFromGame() override;
         virtual uint64_t UnkFunc1() = 0;

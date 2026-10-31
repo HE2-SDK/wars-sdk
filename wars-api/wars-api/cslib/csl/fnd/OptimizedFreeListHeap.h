@@ -44,6 +44,7 @@ namespace csl::fnd {
         virtual void* Alloc(size_t in_size, size_t in_alignment) override;
         virtual void* AllocBottom(size_t in_size, size_t in_alignment) override;
         virtual void Free(void* in_pMemory) override;
+        virtual bool IsIn(void* ptr) const override;
         virtual size_t GetBlockSize(void* ptr) const override;
         virtual void CollectHeapInformation(HeapInformation& heapInformation) const override;
         virtual size_t GetBufferTop() const override;

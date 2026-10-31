@@ -90,7 +90,7 @@ namespace app::gfx {
         bool UpdateNeedleFxParameterInterpolators();
 
     public:
-        virtual void* GetRuntimeTypeInfo() override;
+        virtual void* GetRuntimeTypeInfo() const override;
         virtual void OnAddedToGame() override;
         virtual void OnRemovedFromGame() override;
 		virtual void GameServiceAddedCallback(GameService* gameService) override;

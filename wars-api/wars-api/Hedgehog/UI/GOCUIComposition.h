@@ -31,7 +31,7 @@ namespace hh::ui {
             uint32_t unk3;
         };
 
-		virtual void* GetRuntimeTypeInfo() override;
+		virtual void* GetRuntimeTypeInfo() const override;
 		virtual void Update(fnd::UpdatingPhase phase, const fnd::SUpdateInfo& updateInfo) override;
 		virtual void GetDebugInfoMaybe() override;
 		virtual bool ProcessMessage(fnd::Message& msg) override;

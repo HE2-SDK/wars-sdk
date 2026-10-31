@@ -45,7 +45,7 @@ namespace hh::game
 
 		GameService();
 
-		virtual void* GetRuntimeTypeInfo();
+		virtual void* GetRuntimeTypeInfo() const;
 		virtual void OnAddedToGame() {}
 		virtual void OnRemovedFromGame() {}
 		virtual void Update(const fnd::SUpdateInfo& updateInfo) {}

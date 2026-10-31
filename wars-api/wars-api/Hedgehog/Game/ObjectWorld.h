@@ -15,7 +15,7 @@ namespace hh::game {
         uint8_t flags; // 0 = LEVEL_STARTED, 1 = EDITOR_STARTED
 
     public:
-		virtual void* GetRuntimeTypeInfo() override;
+		virtual void* GetRuntimeTypeInfo() const override;
 		virtual void OnAddedToGame() override;
 		virtual void OnRemovedFromGame() override;
 

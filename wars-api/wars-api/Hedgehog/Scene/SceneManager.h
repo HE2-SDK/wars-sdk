@@ -26,7 +26,7 @@ namespace hh::scene{
         csl::ut::MoveArray<SceneControl*> sceneControls;
         csl::ut::MoveArray<SceneManagerListener*> listeners;
 
-        virtual void* GetRuntimeTypeInfo() override;
+        virtual void* GetRuntimeTypeInfo() const override;
 		virtual void OnAddedToGame() override;
 		virtual void OnRemovedFromGame() override;
 
