@@ -85,8 +85,13 @@ namespace hh
 				this->m_pBuffer[i].~T();
 			}
 
-			if (!isUninitialized())
+			this->m_length = 0;
+
+			if (!isUninitialized()) {
 				hh::fnd::MemoryRouter::GetDebugAllocator()->Free(this->m_pBuffer);
+				this->m_pBuffer = nullptr;
+				this->m_capacity = csl::ut::SIGN_BIT;
+			}
 		}
 
 		TArray<T>& operator=(TArray<T>&& other) {
